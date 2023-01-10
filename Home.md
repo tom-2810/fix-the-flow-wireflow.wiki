@@ -13,4 +13,4 @@ User Story: Als mobiele gebruiker wil ik door middel van een hamburger menu alsn
 # Testen
 
 Naar aanleiding van mijn wireflow tonen, heb ik wat feedback ontvangen. Het was namelijk nog niet duidelijk dat het menu van boven naar beneden opent.
-Dit heb ik opgelost door bij het eerste scherm een blauwe lijn bovenaan te tekenen en bij het tweede scherm onderaan. Dit suggereert dat het menu uitgeklapt is. Ook kreeg ik terug dat er nog wat meer toelichting bij moest, wat ik heb toegevoegd achter een i-icoontje. Daarnaast waren de schetsen van de wireflow duidelijk.
+Dit heb ik opgelost door bij het eerste scherm een blauwe lijn bovenaan te tekenen en bij het tweede scherm onderaan. Dit suggereert dat het menu uitgeklapt is. Ook kreeg ik terug dat er nog wat meer toelichting bij moest, wat ik heb toegevoegd achter een i-icoontje.
